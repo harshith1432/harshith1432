@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:8957e5&text=Harshith%20D&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=MCA%20Student%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20AI%20%26%20Cybersecurity&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Harshith D" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,50:1f6feb,100:8957e5&text=Harshith%20D&fontColor=ffffff&fontSize=64&fontAlignY=36&desc=MCA%20Student%20|%20Full%20Stack%20Developer%20|%20AI%20and%20Cybersecurity&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Harshith D" />
 </p>
 
 <p align="center">
